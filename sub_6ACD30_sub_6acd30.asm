@@ -1,0 +1,4 @@
+006ACD30    push 0x6ADA80
+006ACD35    call 0x005A6BF7
+006ACD3A    pop ecx
+006ACD3B    ret

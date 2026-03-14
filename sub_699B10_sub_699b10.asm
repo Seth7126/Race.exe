@@ -1,0 +1,5 @@
+00699B10    call 0x00407310
+00699B15    push 0x6AD880
+00699B1A    call 0x005A6BF7
+00699B1F    pop ecx
+00699B20    ret

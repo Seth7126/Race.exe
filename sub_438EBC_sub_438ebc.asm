@@ -1,0 +1,20 @@
+00438EBE    add al, byte ptr ds:[edx]
+00438EC0    add al, byte ptr ds:[edx]
+00438EC2    add al, byte ptr ds:[edx]
+00438EC4    add al, byte ptr ds:[edx]
+00438EC6    add al, byte ptr ds:[edx]
+00438EC8    add al, byte ptr ds:[eax]
+00438ECA    add al, byte ptr ds:[eax]
+00438ECC    add al, byte ptr ds:[eax]
+00438ECE    add al, byte ptr ds:[eax]
+00438ED0    add al, byte ptr ds:[edx]
+00438ED2    add al, byte ptr ds:[edx]
+00438ED4    add al, byte ptr ds:[edx]
+00438ED6    add al, byte ptr ds:[edx]
+00438ED8    add al, byte ptr ds:[edx]
+00438EDA    add dword ptr ds:[edx], eax
+00438EDC    add al, byte ptr ds:[edx]
+00438EDE    add al, byte ptr ds:[edx]
+00438EE0    add al, byte ptr ds:[edx]
+00438EE2    add esp, ecx
+00438EE4    int3

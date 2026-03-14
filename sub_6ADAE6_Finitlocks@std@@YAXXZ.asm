@@ -1,0 +1,2 @@
+006ADAE6    mov ecx, 0xBEC508
+006ADAEB    jmp 0x005A6994

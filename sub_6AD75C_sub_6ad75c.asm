@@ -1,0 +1,6 @@
+006AD75C    mov ecx, 0xBEC3B0
+006AD761    call 0x005A6963
+006AD766    push 0x6ADADC
+006AD76B    call 0x005A6BF7
+006AD770    pop ecx
+006AD771    ret

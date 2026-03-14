@@ -1,0 +1,2 @@
+005A6BF1    call 0x005A765B
+005A6BF6    ret

@@ -1,0 +1,20 @@
+0068922D    call 0x00689301
+00689232    fstp st0
+00689234    fstp st0
+00689236    or cl, cl
+00689238    jnz 0x00689248
+0068923A    fldz
+0068923C    cmp eax, 0x01
+0068923F    jnz 0x00689247
+00689241    or ch, ch
+00689243    jz 0x00689247
+00689245    fchs
+00689247    ret
+00689248    mov byte ptr ss:[ebp-0x90], 0x02
+0068924F    fld tbyte ptr ds:[0x00837A50]
+00689255    cmp eax, 0x01
+00689258    jnz 0x00689247
+0068925A    or ch, ch
+0068925C    jz 0x00689247
+0068925E    fchs
+00689260    jmp 0x00689247

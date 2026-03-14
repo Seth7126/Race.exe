@@ -1,0 +1,5 @@
+006A8830    call 0x00474260
+006A8835    push 0x6AD890
+006A883A    call 0x005A6BF7
+006A883F    pop ecx
+006A8840    ret

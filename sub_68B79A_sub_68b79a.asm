@@ -1,0 +1,2 @@
+0068B79A    mov edx, 0x8A5AA0
+0068B79F    jmp 0x006889F0

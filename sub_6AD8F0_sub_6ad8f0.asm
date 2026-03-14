@@ -1,0 +1,3 @@
+006AD8F0    push 0xBE1AE0
+006AD8F5    call 0x004F6620
+006AD8FA    ret

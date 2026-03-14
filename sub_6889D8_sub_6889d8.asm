@@ -1,0 +1,5 @@
+006889D8    fstp st0
+006889DA    mov cl, ch
+006889DC    jmp 0x006889DE
+006889DE    call 0x006889AC
+006889E3    jmp 0x00688743

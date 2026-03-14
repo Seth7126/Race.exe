@@ -1,0 +1,4 @@
+005C8D60    push 0x6B39F4
+005C8D65    call 0x005CCE60
+005C8D6A    add esp, 0x04
+005C8D6D    ret

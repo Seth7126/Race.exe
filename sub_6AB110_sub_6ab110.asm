@@ -1,0 +1,4 @@
+006AB110    push 0x6AD9F0
+006AB115    call 0x005A6BF7
+006AB11A    pop ecx
+006AB11B    ret

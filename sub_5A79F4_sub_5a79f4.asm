@@ -1,0 +1,15 @@
+005A79F4    call 0x005AF001
+005A79F9    test eax, eax
+005A79FB    jz 0x005A7A05
+005A79FD    push 0x16
+005A79FF    call 0x005AF24E
+005A7A04    pop ecx
+005A7A05    test byte ptr ds:[0x008B8088], 0x02
+005A7A0C    jz 0x005A7A1F
+005A7A0E    push 0x01
+005A7A10    push 0x40000015
+005A7A15    push 0x03
+005A7A17    call 0x005AD225
+005A7A1C    add esp, 0x0C
+005A7A1F    push 0x03
+005A7A21    call 0x005A78A8

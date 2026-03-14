@@ -1,0 +1,2 @@
+0068B7E9    mov edx, 0x8A645A
+0068B7EE    jmp 0x0068B7DD

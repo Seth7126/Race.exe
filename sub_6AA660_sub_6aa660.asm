@@ -1,0 +1,8 @@
+006AA660    push 0x83F3D3
+006AA665    push 0x00
+006AA667    push 0x514FB0
+006AA66C    push 0x514F90
+006AA671    push 0x1D
+006AA673    call 0x00508910
+006AA678    add esp, 0x14
+006AA67B    ret

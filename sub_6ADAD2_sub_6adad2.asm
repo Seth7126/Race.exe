@@ -1,0 +1,2 @@
+006ADAD2    mov ecx, 0xBEC348
+006ADAD7    jmp 0x005A6915

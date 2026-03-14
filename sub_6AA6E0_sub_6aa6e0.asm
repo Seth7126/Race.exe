@@ -1,0 +1,8 @@
+006AA6E0    push 0x83F3D3
+006AA6E5    push 0x550750
+006AA6EA    push 0x00
+006AA6EC    push 0x00
+006AA6EE    push 0x21
+006AA6F0    call 0x00508910
+006AA6F5    add esp, 0x14
+006AA6F8    ret

@@ -1,0 +1,8 @@
+006A8980    push 0x876C4C
+006A8985    push 0x4B4330
+006A898A    push 0x00
+006A898C    push 0x00
+006A898E    push 0x1C
+006A8990    call 0x00508910
+006A8995    add esp, 0x14
+006A8998    ret

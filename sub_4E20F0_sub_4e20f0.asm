@@ -1,0 +1,15 @@
+004E20F0    cmp byte ptr ds:[0x03078599], 0x00
+004E20F7    jz 0x004E212B
+004E20F9    push 0x87D90C
+004E20FE    push 0xABB
+004E2103    push 0x87D25C
+004E2108    push 0x83F3D3
+004E210D    push 0x87D4F4
+004E2112    call 0x004C5870
+004E2117    add esp, 0x14
+004E211A    call dword ptr ds:[0x006AE1D0]
+004E2120    cmp eax, 0x01
+004E2123    jnz 0x004E2126
+004E2125    int3
+004E2126    jmp 0x004C5A30
+004E212B    ret

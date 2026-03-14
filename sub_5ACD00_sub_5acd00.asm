@@ -1,0 +1,3 @@
+005ACD00    dword E2D415FF
+005ACD04    push 0x00
+005ACD06    ret 0x04
